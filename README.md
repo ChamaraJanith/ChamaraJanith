@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
 
   <!-- Cinematic V2 Animated Hero Banner -->
   <a href="https://github.com/ChamaraJanith">
@@ -35,22 +35,9 @@
 ## ⚡ Engineer Profile &amp; Experience
 
 <img src="./assets/profile-card.svg" width="100%" alt="Chamara Janith Abeyrathna - Engineer Profile"/>
-  <tr>
-    <td width="64%" valign="top">
-
-
-  </td>
-    <td width="36%" align="center" valign="middle">
-      <img src="https://github.com/ChamaraJanith.png?size=160" alt="Chamara Abeyrathna" width="132" />
-      <br/>
-      <sub><b>💼 Interning at:</b> Global Cooperation (Pvt) Ltd</sub>
-      <br/>
-      <sub><b>📍 Location:</b> Maharagama, Sri Lanka (On-site)</sub>
-      <br/>
-      <sub><b>🎯 Status:</b> Open to Full-Stack / Backend / QA collaborations</sub>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <img src="./assets/profile-photo-circle.png" width="132" height="132" alt="Chamara Abeyrathna"/>
+</div>
 
 <img src="./assets/career-radar.svg" width="100%" alt="Engineering Journey Timeline"/>
 
@@ -356,8 +343,6 @@ User    Doctor    Appt       AI     Video   Notif     Fee     Payment
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ChamaraJanith/ChamaraJanith/output/github-contribution-grid-snake.svg" />
     <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/ChamaraJanith/ChamaraJanith/output/github-contribution-grid-snake-dark.svg" width="100%" />
   </picture>
-<<<<<<< HEAD
-=======
 </div>
 
 <br/>
@@ -366,7 +351,6 @@ User    Doctor    Appt       AI     Video   Notif     Fee     Payment
   <i>"Committed to writing clean code, architecting resilient systems, and delivering rigorously tested experiences."</i>
   <br/><br/>
   <img src="https://capsule-render.vercel.app/render?type=waving&color=0:0284C7,50:0F172A,100:070B14&height=120&section=footer&animation=twinkling" width="100%" alt="Footer Wave"/>
->>>>>>> a44b58ee5e98e15752fffb426e38ecac89094d58
 </div>
 
 <br/>
