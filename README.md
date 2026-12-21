@@ -35,9 +35,6 @@
 ## ⚡ Engineer Profile &amp; Experience
 
 <img src="./assets/profile-card.svg" width="100%" alt="Chamara Janith Abeyrathna - Engineer Profile"/>
-<div align="center">
-  <img src="./assets/profile-photo-circle.png" width="132" height="132" alt="Chamara Abeyrathna"/>
-</div>
 
 <img src="./assets/career-radar.svg" width="100%" alt="Engineering Journey Timeline"/>
 
