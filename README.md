@@ -314,7 +314,7 @@ User    Doctor    Appt       AI     Video   Notif     Fee     Payment
 ## 📈 Telemetry &amp; Contribution Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ChamaraJanith&show_icons=true&hide_border=true&bg_color=0B1120&title_color=00F0FF&text_color=CBD5E1&icon_color=38BDF8&ring_color=00F0FF&border_radius=12" height="190" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=ChamaraJanith&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0B1120&title_color=00F0FF&text_color=CBD5E1&icon_color=38BDF8&ring_color=00F0FF&border_radius=12" height="190" alt="GitHub Stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChamaraJanith&layout=compact&langs_count=8&hide_border=true&bg_color=0B1120&title_color=00F0FF&text_color=CBD5E1&border_radius=12" height="190" alt="Top Languages" />
 </div>
 
@@ -327,9 +327,10 @@ User    Doctor    Appt       AI     Video   Notif     Fee     Payment
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ChamaraJanith&bg_color=0B1120&color=00F0FF&line=38BDF8&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Contribution Graph" />
+  <sub><b>COMMIT GRID ANIMATION</b></sub>
+  <br/><br/>
+  <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/ChamaraJanith/ChamaraJanith/output/github-contribution-grid-snake-dark.svg" width="100%" />
 </div>
-
 <br/>
 
 <div align="center">
