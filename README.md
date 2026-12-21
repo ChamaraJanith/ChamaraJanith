@@ -38,23 +38,6 @@
   <tr>
     <td width="64%" valign="top">
 
-```typescript
-const engineer = {
-  name: "Chamara Janith Abeyrathna",
-  role: "Software Engineering Intern @ Global Cooperation (Pvt) Ltd",
-  education: "BSc SWE Undergraduate @ SLIIT (2024 – Present | Year 3)",
-  gpa: "3.44 / 4.00",
-  location: "Sri Lanka",
-  specialties: [
-    "Event-Driven Microservices (Node.js, RabbitMQ, Docker, K8s)",
-    "Real-Time Full-Stack Web & GIS (React 19, Vue 3, Socket.IO, Leaflet)",
-    "Mobile & IoT Systems (React Native, Kotlin, ESP32, C++)",
-    "AI & OCR Pipelines (Gemini AI, FastAPI + Tesseract OCR)",
-    "Automated QA & Load Testing (Jest, Supertest, Vitest, Artillery)"
-  ],
-  motto: "Code is only as good as its architecture and its tests."
-};
-```
 
   </td>
     <td width="36%" align="center" valign="middle">
