@@ -58,7 +58,7 @@ const engineer = {
 
   </td>
     <td width="36%" align="center" valign="middle">
-      <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Man%20Technologist%20Medium-Dark%20Skin%20Tone.png" alt="Developer Avatar" width="132" />
+      <img src="https://github.com/ChamaraJanith.png?size=160" alt="Chamara Abeyrathna" width="132" />
       <br/>
       <sub><b>💼 Interning at:</b> Global Cooperation (Pvt) Ltd</sub>
       <br/>
