@@ -327,27 +327,21 @@ User    Doctor    Appt       AI     Video   Notif     Fee     Payment
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ChamaraJanith&bg_color=0B1120&color=94A3B8&line=00F0FF&point=FFFFFF&area=true&area_color=0891B2&hide_border=true&custom_title=Contribution%20Telemetry%20%26%20Velocity" width="100%" alt="Contribution Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ChamaraJanith&bg_color=0B1120&color=00F0FF&line=38BDF8&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Contribution Graph" />
 </div>
 
 <br/>
 
 <div align="center">
   <sub><b>COMMIT GRID ANIMATION</b></sub>
-  <br/>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ChamaraJanith/ChamaraJanith/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ChamaraJanith/ChamaraJanith/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/ChamaraJanith/ChamaraJanith/output/github-contribution-grid-snake-dark.svg" width="100%" />
-  </picture>
+  <br/><br/>
+  <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/ChamaraJanith/ChamaraJanith/output/github-contribution-grid-snake-dark.svg" width="100%" />
 </div>
 
 <br/>
 
 <div align="center">
-  <i>"Committed to writing clean code, architecting resilient systems, and delivering rigorously tested experiences."</i>
-  <br/><br/>
-  <img src="https://capsule-render.vercel.app/render?type=waving&color=0:0284C7,50:0F172A,100:070B14&height=120&section=footer&animation=twinkling" width="100%" alt="Footer Wave"/>
+  <img src="./assets/footer-wave.svg" width="100%" alt="Footer Wave"/>
 </div>
 
 <br/>

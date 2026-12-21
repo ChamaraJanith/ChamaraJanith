@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 140" width="100%" height="140" role="img" aria-label="Chamara Abeyrathna - Footer">
+  <defs>
+    <clipPath id="clipFooter">
+      <rect x="0" y="0" width="1200" height="140" rx="14" ry="14" />
+    </clipPath>
+
+    <linearGradient id="fwBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#020617" />
+      <stop offset="50%" stop-color="#070E21" />
+      <stop offset="100%" stop-color="#020617" />
+    </linearGradient>
+
+    <radialGradient id="fwGlow" cx="50%" cy="68%" r="45%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.22" />
+      <stop offset="60%" stop-color="#6366F1" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#020617" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="fwWave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#312E81" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#1E3A8A" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#312E81" stop-opacity="0.55" />
+    </linearGradient>
+
+    <linearGradient id="fwWave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#06B6D4" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0.45" />
+    </linearGradient>
+
+    <linearGradient id="fwWave3" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0B1325" stop-opacity="0.96" />
+      <stop offset="100%" stop-color="#020617" stop-opacity="1" />
+    </linearGradient>
+
+    <linearGradient id="fwCrest" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.5" />
+      <stop offset="50%" stop-color="#00F0FF" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.5" />
+    </linearGradient>
+
+    <linearGradient id="fwBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.4" />
+      <stop offset="50%" stop-color="#1E293B" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.4" />
+    </linearGradient>
+
+    <style>
+      .fw-quote { font-family: 'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; font-style: italic; }
+      .fw-mono  { font-family: 'JetBrains Mono', 'Fira Code', 'Consolas', monospace; }
+      .fw-dot   { animation: fwPulse 2.4s ease-in-out infinite; }
+      @keyframes fwPulse {
+        0%, 100% { opacity: 0.9; }
+        50% { opacity: 0.3; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#clipFooter)">
+    <rect x="0" y="0" width="1200" height="140" fill="url(#fwBg)" />
+    <ellipse cx="600" cy="95" rx="460" ry="70" fill="url(#fwGlow)" />
+
+    
+    <text x="600" y="42" text-anchor="middle" class="fw-quote" font-size="14.5" fill="#CBD5E1">"Committed to writing clean code, architecting resilient systems, and delivering rigorously tested experiences."</text>
+    <text x="600" y="64" text-anchor="middle" class="fw-mono" font-size="10.2" fill="#38BDF8" letter-spacing="2">CHAMARA ABEYRATHNA  •  SRI LANKA  •  2026</text>
+
+    
+    <g>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="16s" repeatCount="indefinite" />
+      <path d="M 0 78 C 200 78, 400 106, 600 106 C 800 106, 1000 78, 1200 78 C 1400 78, 1600 106, 1800 106 C 2000 106, 2200 78, 2400 78 L 2400 140 L 0 140 Z" fill="url(#fwWave1)" />
+    </g>
+
+    
+    <g>
+      <animateTransform attributeName="transform" type="translate" from="-1200 0" to="0 0" dur="11s" repeatCount="indefinite" />
+      <path d="M 0 112 C 200 112, 400 84, 600 84 C 800 84, 1000 112, 1200 112 C 1400 112, 1600 84, 1800 84 C 2000 84, 2200 112, 2400 112 L 2400 140 L 0 140 Z" fill="url(#fwWave2)" />
+    </g>
+
+    
+    <g>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="9s" repeatCount="indefinite" />
+      <path d="M 0 100 C 200 100, 400 124, 600 124 C 800 124, 1000 100, 1200 100 C 1400 100, 1600 124, 1800 124 C 2000 124, 2200 100, 2400 100 L 2400 140 L 0 140 Z" fill="url(#fwWave3)" />
+      <path d="M 0 100 C 200 100, 400 124, 600 124 C 800 124, 1000 100, 1200 100 C 1400 100, 1600 124, 1800 124 C 2000 124, 2200 100, 2400 100" fill="none" stroke="url(#fwCrest)" stroke-width="1.6" />
+    </g>
+
+    
+    <circle class="fw-dot" cx="140" cy="40" r="1.6" fill="#00F0FF" />
+    <circle class="fw-dot" cx="1060" cy="44" r="1.6" fill="#818CF8" />
+
+    <rect x="0.75" y="0.75" width="1198.5" height="138.5" rx="13.5" ry="13.5" fill="none" stroke="url(#fwBorder)" stroke-width="1.4" />
+  </g>
+</svg>
