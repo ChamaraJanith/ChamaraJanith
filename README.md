@@ -342,7 +342,3 @@ User    Doctor    Appt       AI     Video   Notif     Fee     Payment
 
 <br/>
 
-<div align="center">
-  <br/><br/>
-  <img src="https://capsule-render.vercel.app/render?type=waving&color=0:0284C7,50:0F172A,100:070B14&height=120&section=footer&animation=twinkling" width="100%" alt="Footer Wave"/>
-</div>
