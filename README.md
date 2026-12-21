@@ -373,6 +373,17 @@ User    Doctor    Appt       AI     Video   Notif     Fee     Payment
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ChamaraJanith/ChamaraJanith/output/github-contribution-grid-snake.svg" />
     <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/ChamaraJanith/ChamaraJanith/output/github-contribution-grid-snake-dark.svg" width="100%" />
   </picture>
+<<<<<<< HEAD
+=======
+</div>
+
+<br/>
+
+<div align="center">
+  <i>"Committed to writing clean code, architecting resilient systems, and delivering rigorously tested experiences."</i>
+  <br/><br/>
+  <img src="https://capsule-render.vercel.app/render?type=waving&color=0:0284C7,50:0F172A,100:070B14&height=120&section=footer&animation=twinkling" width="100%" alt="Footer Wave"/>
+>>>>>>> a44b58ee5e98e15752fffb426e38ecac89094d58
 </div>
 
 <br/>
