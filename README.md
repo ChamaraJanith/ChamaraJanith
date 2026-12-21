@@ -333,11 +333,6 @@ User    Doctor    Appt       AI     Video   Notif     Fee     Payment
 </div>
 <br/>
 
-<div align="center">
-  <sub><b>COMMIT GRID ANIMATION</b></sub>
-  <br/><br/>
-  <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/ChamaraJanith/ChamaraJanith/output/github-contribution-grid-snake-dark.svg" width="100%" />
-</div>
 
 <br/>
 
