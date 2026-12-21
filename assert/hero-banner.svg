@@ -1,0 +1,250 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="100%" height="380" role="img" aria-label="Chamara Abeyrathna - Software Engineering Cinematic Banner">
+  <defs>
+    <clipPath id="clipHeroV2">
+      <rect x="0" y="0" width="1200" height="380" rx="18" ry="18" />
+    </clipPath>
+
+    <linearGradient id="bgDeep" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#020617" />
+      <stop offset="50%" stop-color="#070E21" />
+      <stop offset="100%" stop-color="#020617" />
+    </linearGradient>
+
+    <radialGradient id="nebCyan" cx="78%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.28" />
+      <stop offset="48%" stop-color="#0284C7" stop-opacity="0.11" />
+      <stop offset="100%" stop-color="#020617" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="nebIndigo" cx="16%" cy="22%" r="46%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.26" />
+      <stop offset="52%" stop-color="#312E81" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#020617" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="nebEmerald" cx="50%" cy="98%" r="36%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#020617" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="titleMetal" x1="-50%" y1="0%" x2="150%" y2="0%">
+      <stop offset="0%" stop-color="#CBD5E1" />
+      <stop offset="28%" stop-color="#FFFFFF" />
+      <stop offset="50%" stop-color="#00F0FF" />
+      <stop offset="72%" stop-color="#818CF8" />
+      <stop offset="100%" stop-color="#CBD5E1" />
+      <animate attributeName="x1" values="-100%;100%;-100%" dur="8.5s" repeatCount="indefinite" />
+      <animate attributeName="x2" values="50%;250%;50%" dur="8.5s" repeatCount="indefinite" />
+    </linearGradient>
+
+    <linearGradient id="barAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="1" />
+      <stop offset="55%" stop-color="#6366F1" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#00F0FF" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="gridPersp" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0" />
+      <stop offset="35%" stop-color="#0EA5E9" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#00F0FF" stop-opacity="0.34" />
+    </linearGradient>
+
+    <linearGradient id="flareSweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0" />
+      <stop offset="48%" stop-color="#00F0FF" stop-opacity="0.08" />
+      <stop offset="52%" stop-color="#E0F2FE" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#00F0FF" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="ringSweep" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00F0FF" />
+      <stop offset="52%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+
+    <linearGradient id="radarCone" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.30" />
+      <stop offset="100%" stop-color="#00F0FF" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="frameBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.6" />
+      <stop offset="45%" stop-color="#1E293B" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.6" />
+    </linearGradient>
+
+    <filter id="glowCy" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="softHalo" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="18" />
+    </filter>
+
+    <style>
+      .h-title { font-family: 'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; font-weight: 800; letter-spacing: 2.6px; }
+      .h-mono  { font-family: 'JetBrains Mono', 'Fira Code', 'Consolas', monospace; }
+      .h-sans  { font-family: 'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+      .blink   { animation: pulseDot 1.7s ease-in-out infinite; }
+      .sweep   { animation: sweepX 7s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+      .pA      { animation: rise 9s linear infinite; }
+      .pB      { animation: rise 11.5s linear infinite 2.2s; }
+      .pC      { animation: rise 10s linear infinite 4.8s; }
+      .hexP    { animation: pulseHex 3.8s ease-in-out infinite; }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.28; }
+      }
+      @keyframes sweepX {
+        0% { transform: translateX(-360px); }
+        100% { transform: translateX(1360px); }
+      }
+      @keyframes rise {
+        0% { transform: translateY(0px); opacity: 0; }
+        15% { opacity: 0.85; }
+        85% { opacity: 0.5; }
+        100% { transform: translateY(-230px); opacity: 0; }
+      }
+      @keyframes pulseHex {
+        0%, 100% { opacity: 0.4; }
+        50% { opacity: 0.95; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#clipHeroV2)">
+    
+    <rect x="0" y="0" width="1200" height="380" fill="url(#bgDeep)" />
+
+    
+    <ellipse cx="960" cy="182" rx="400" ry="250" fill="url(#nebCyan)">
+      <animate attributeName="rx" values="365;435;365" dur="10s" repeatCount="indefinite" />
+      <animate attributeName="cy" values="182;162;182" dur="12s" repeatCount="indefinite" />
+    </ellipse>
+    <ellipse cx="195" cy="75" rx="360" ry="220" fill="url(#nebIndigo)">
+      <animate attributeName="rx" values="330;390;330" dur="11s" repeatCount="indefinite" />
+      <animate attributeName="cx" values="195;235;195" dur="13s" repeatCount="indefinite" />
+    </ellipse>
+    <ellipse cx="590" cy="368" rx="430" ry="110" fill="url(#nebEmerald)" />
+
+    
+    <g stroke="url(#gridPersp)" stroke-width="1" opacity="0.68">
+      <line x1="0" y1="286" x2="1200" y2="286" />
+      <line x1="0" y1="306" x2="1200" y2="306" />
+      <line x1="0" y1="331" x2="1200" y2="331" />
+      <line x1="0" y1="362" x2="1200" y2="362" />
+      <line x1="600" y1="250" x2="-150" y2="388" />
+      <line x1="600" y1="250" x2="90" y2="388" />
+      <line x1="600" y1="250" x2="290" y2="388" />
+      <line x1="600" y1="250" x2="460" y2="388" />
+      <line x1="600" y1="250" x2="600" y2="388" />
+      <line x1="600" y1="250" x2="740" y2="388" />
+      <line x1="600" y1="250" x2="910" y2="388" />
+      <line x1="600" y1="250" x2="1110" y2="388" />
+      <line x1="600" y1="250" x2="1350" y2="388" />
+    </g>
+
+    
+    <g fill="#00F0FF">
+      <circle class="pA" cx="115" cy="340" r="2.2" />
+      <circle class="pB" cx="265" cy="355" r="1.4" fill="#818CF8" />
+      <circle class="pC" cx="420" cy="335" r="1.9" fill="#10B981" />
+      <circle class="pA" cx="560" cy="360" r="1.3" fill="#38BDF8" />
+      <circle class="pB" cx="715" cy="345" r="2.1" fill="#818CF8" />
+      <circle class="pC" cx="855" cy="332" r="1.6" />
+      <circle class="pA" cx="1075" cy="350" r="2.0" fill="#10B981" />
+    </g>
+
+    
+    <rect class="sweep" x="0" y="0" width="270" height="380" fill="url(#flareSweep)" transform="skewX(-18)" />
+
+    
+    <g stroke="#00F0FF" stroke-width="1.6" fill="none" opacity="0.55">
+      <path d="M22,40 L22,22 L42,22" />
+      <path d="M1158,22 L1178,22 L1178,40" />
+      <path d="M22,340 L22,358 L42,358" />
+      <path d="M1158,358 L1178,358 L1178,340" />
+    </g>
+
+    
+    <g transform="translate(988, 188)">
+      <circle cx="0" cy="0" r="84" fill="#00F0FF" opacity="0.12" filter="url(#softHalo)" />
+
+      
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="8s" repeatCount="indefinite" />
+        <path d="M0,0 L0,-108 A108,108 0 0,1 88,-62 Z" fill="url(#radarCone)" />
+        <line x1="0" y1="0" x2="0" y2="-108" stroke="#00F0FF" stroke-width="1.4" opacity="0.7" />
+      </g>
+
+      
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="32s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="120" fill="none" stroke="#1E293B" stroke-width="1.2" />
+        <circle cx="0" cy="0" r="120" fill="none" stroke="url(#ringSweep)" stroke-width="2.2" stroke-dasharray="68 42 14 38 92 48" opacity="0.92" />
+        <circle cx="120" cy="0" r="4" fill="#00F0FF" filter="url(#glowCy)" />
+        <circle cx="-120" cy="0" r="3" fill="#818CF8" />
+        <circle cx="0" cy="120" r="2.8" fill="#10B981" />
+      </g>
+
+      
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="19s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="88" fill="none" stroke="#0EA5E9" stroke-width="1.6" stroke-dasharray="30 22 8 22" opacity="0.78" />
+        <circle cx="0" cy="-88" r="3.4" fill="#38BDF8" filter="url(#glowCy)" />
+      </g>
+
+      
+      <polygon points="0,-54 47,-27 47,27 0,54 -47,27 -47,-27" fill="#070E21" fill-opacity="0.82" stroke="url(#ringSweep)" stroke-width="1.8" />
+      <polygon class="hexP" points="0,-42 36,-21 36,21 0,42 -36,21 -36,-21" fill="none" stroke="#00F0FF" stroke-width="0.9" stroke-dasharray="6 4" />
+      <text x="0" y="7" text-anchor="middle" class="h-mono" font-size="22" font-weight="700" fill="#E2E8F0" filter="url(#glowCy)">&lt;/&gt;</text>
+
+      
+      <text x="0" y="-134" text-anchor="middle" class="h-mono" font-size="9" fill="#64748B" letter-spacing="2">SYS.TELEMETRY // 2026</text>
+      <text x="0" y="141" text-anchor="middle" class="h-mono" font-size="9" fill="#38BDF8" letter-spacing="2">CLOUD • AI • IOT • QA</text>
+    </g>
+
+    
+    <g transform="translate(68, 42)">
+      <rect x="0" y="0" width="276" height="28" rx="14" fill="#0B1120" fill-opacity="0.88" stroke="#1E293B" stroke-width="1" />
+      <circle class="blink" cx="17" cy="14" r="4" fill="#10B981" filter="url(#glowCy)" />
+      <text x="31" y="18" class="h-mono" font-size="10.8" fill="#CBD5E1" letter-spacing="1.4">LIVE • SWE INTERN • OPEN TO BUILD</text>
+    </g>
+
+    
+    <text x="68" y="142" class="h-title" font-size="45" fill="url(#titleMetal)" filter="url(#glowCy)">CHAMARA ABEYRATHNA</text>
+
+    
+    <rect x="68" y="160" width="540" height="3" rx="1.5" fill="url(#barAccent)">
+      <animate attributeName="width" values="280;560;440;560" dur="7s" repeatCount="indefinite" />
+    </rect>
+
+    
+    <text x="68" y="198" class="h-mono" font-size="14.5" font-weight="600" fill="#38BDF8" letter-spacing="1.7">MICROSERVICES  •  FULL-STACK  •  IOT  •  QA</text>
+
+    
+    <text x="68" y="232" class="h-sans" font-size="15.5" fill="#94A3B8">Engineering distributed systems, inclusive mobile apps, and rigorously tested software.</text>
+
+    
+    <g transform="translate(68, 266)">
+      <rect x="0" y="0" width="186" height="34" rx="8" fill="#0B1120" fill-opacity="0.9" stroke="#1E293B" />
+      <text x="15" y="21" class="h-mono" font-size="11.2" fill="#E2E8F0">🎓 SLIIT • Y3 (2024–)</text>
+
+      <rect x="198" y="0" width="224" height="34" rx="8" fill="#0B1120" fill-opacity="0.9" stroke="#1E293B" />
+      <text x="213" y="21" class="h-mono" font-size="11.2" fill="#10B981">💼 SWE @ Global Coop</text>
+
+      <rect x="434" y="0" width="150" height="34" rx="8" fill="#0B1120" fill-opacity="0.9" stroke="#1E293B" />
+      <text x="449" y="21" class="h-mono" font-size="11.2" fill="#00F0FF">GPA 3.44 / 4.00</text>
+    </g>
+
+    
+    <text x="68" y="328" class="h-mono" font-size="11" fill="#64748B" letter-spacing="1">📍 SRI LANKA   •   🧪 593+ AUTOMATED TESTS   •   ⚡ MINI HACKATHON ’26</text>
+
+    
+    <rect x="0.75" y="0.75" width="1198.5" height="378.5" rx="17.5" ry="17.5" fill="none" stroke="url(#frameBorder)" stroke-width="1.5" />
+  </g>
+</svg>
